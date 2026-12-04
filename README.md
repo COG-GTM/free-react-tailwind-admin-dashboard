@@ -44,7 +44,7 @@ control panels. It's built on:
 
 To get started with TailAdmin, ensure you have the following prerequisites installed and set up:
 
-- Node.js 18.x or later (recommended to use Node.js 20.x or later), which includes npm
+- Node.js 20.x or later, which includes npm (the locked `react-router` requires Node 20+; on Node 18, `npm install` warns `EBADENGINE` and fails if `engine-strict` is set)
 - Git
 - Yarn is optional and is not bundled with Node.js; install it separately if you want the `yarn` commands below
 
@@ -78,7 +78,7 @@ cd free-react-tailwind-admin-dashboard
    yarn dev
    ```
 
-   Open http://localhost:5173 in your browser. Vite uses the next free port if 5173 is taken; the terminal prints the URL it chose.
+   Open http://localhost:5173 in your browser. Vite uses the next free port if 5173 is taken; the terminal prints the URL it chose. The browser tests in `tests/` always use port 5173, so free that port before running them.
 
 ## Components
 
