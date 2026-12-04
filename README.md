@@ -44,7 +44,7 @@ control panels. It's built on:
 
 To get started with TailAdmin, ensure you have the following prerequisites installed and set up:
 
-- Node.js 20.x or later, which includes npm (the locked `react-router` requires Node 20+; on Node 18, `npm install` warns `EBADENGINE` and fails if `engine-strict` is set)
+- Node.js 20.9 or later, or 22.x or later (not 21.x), which includes npm. The locked `react-router`, ESLint and Vite versions need these; on other versions `npm install` warns `EBADENGINE` and fails if `engine-strict` is set
 - Git
 - Yarn is optional and is not bundled with Node.js; install it separately if you want the `yarn` commands below
 
