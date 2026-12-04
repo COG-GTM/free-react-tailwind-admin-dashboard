@@ -44,14 +44,17 @@ control panels. It's built on:
 
 To get started with TailAdmin, ensure you have the following prerequisites installed and set up:
 
-- Node.js 18.x or later (recommended to use Node.js 20.x or later)
+- Node.js 18.x or later (recommended to use Node.js 20.x or later), which includes npm
+- Git
+- Yarn is optional and is not bundled with Node.js; install it separately if you want the `yarn` commands below
 
 ### Cloning the Repository
 
-Clone the repository using the following command:
+Clone the repository and move into it:
 
 ```bash
-git clone https://github.com/TailAdmin/free-react-tailwind-admin-dashboard.git
+git clone https://github.com/COG-GTM/free-react-tailwind-admin-dashboard.git
+cd free-react-tailwind-admin-dashboard
 ```
 
 > Windows Users: place the repository near the root of your drive if you face issues while cloning.
@@ -66,12 +69,16 @@ git clone https://github.com/TailAdmin/free-react-tailwind-admin-dashboard.git
 
    > Use the `--legacy-peer-deps` flag, if you face issues while installing.
 
+   > Only `package-lock.json` is committed, so `npm install` gives the locked dependency versions. `yarn install` ignores it and resolves the newest matching versions, which can differ from what npm installs.
+
 2. Start the development server:
    ```bash
    npm run dev
    # or
    yarn dev
    ```
+
+   Open http://localhost:5173 in your browser. Vite uses the next free port if 5173 is taken; the terminal prints the URL it chose.
 
 ## Components
 
