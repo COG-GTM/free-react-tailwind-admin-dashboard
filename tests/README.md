@@ -36,7 +36,7 @@ playwright install
 ### 1. Start the Development Server
 First, make sure the React development server is running:
 ```bash
-cd ~/repos/free-react-tailwind-admin-dashboard
+cd free-react-tailwind-admin-dashboard  # your clone of this repo
 npm run dev
 ```
 The server should be accessible at http://localhost:5173
@@ -85,7 +85,7 @@ Both tests will:
 ### Server Not Running
 If you get "Server is not running" error:
 ```bash
-cd ~/repos/free-react-tailwind-admin-dashboard
+cd free-react-tailwind-admin-dashboard  # your clone of this repo
 npm run dev
 ```
 
